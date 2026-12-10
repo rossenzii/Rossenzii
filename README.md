@@ -2,7 +2,7 @@
 ### 🌱 Rossenzii's Github
 
 #### 💼 Work Experience
-- (주)크로스허브 | Backend Intern | (2026.09-ing)
+- (주)크로스허브 Backend Intern | (2026.09-ing)
 
 #### 🏆 Awards
 
