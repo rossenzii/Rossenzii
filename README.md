@@ -6,7 +6,7 @@
 
 #### 🏆 Awards
 
-- KUSITMS 33rd Meetup Day - Excellence Award (`2026.06`) · [MATE](https://github.com/KUSITMS-CHECKMATE/MATE-SERVER)
+- KUSITMS 33rd Meetup Day - 우수상 (`2026.06`) · [MATE](https://github.com/KUSITMS-CHECKMATE/MATE-SERVER)
 - (주)씨그로 리트머스 산학 프로젝트 - 우수상 (`2026.03`)
 - 파주 시민 AI 혁신 아이디어 경진대회 (DACON) - 장려상 (`2025.12`) · [Paju Chatbot](https://github.com/Bitamin-Paju-AI-Dacon/paju_chatbot)
 
